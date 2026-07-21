@@ -1,7 +1,8 @@
 body {
   margin: 0;
+  padding: 0;
   font-family: Arial, sans-serif;
-  background: #222;
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
   display: flex;
   justify-content: center;
   align-items: center;
@@ -10,25 +11,35 @@ body {
 
 .app {
   text-align: center;
-  color: white;
+}
+
+h1 {
+  color: rgb(10, 10, 10);
+  margin-bottom: 20px;
+  font-size: 35px;
 }
 
 .calculator {
-  background: #333;
+  background: #222;
   padding: 20px;
-  border-radius: 10px;
-  width: 280px;
+  border-radius: 20px;
+  width: 340px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
 }
 
 .display {
   width: 100%;
-  height: 50px;
-  font-size: 22px;
-  margin-bottom: 15px;
+  height: 60px;
+  font-size: 28px;
   text-align: right;
-  padding-right: 10px;
   border: none;
-  border-radius: 5px;
+  outline: none;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  padding-right: 10px;
+  background: white;
+  color: black;
+  box-sizing: border-box;
 }
 
 .buttons {
@@ -38,14 +49,59 @@ body {
 }
 
 button {
-  padding: 15px;
-  font-size: 18px;
+  height: 60px;
   border: none;
-  border-radius: 5px;
+  border-radius: 10px;
+  font-size: 22px;
+  font-weight: bold;
   cursor: pointer;
+  transition: 0.3s;
+  background: #05f3ef;
 }
 
 button:hover {
-  background: orange;
-  color: white;
+  transform: scale(1.05);
+  background: #3d628d;
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+/* Clear Button */
+button:nth-child(1) {
+  background: #ff3b30;
+  color: rgb(10, 10, 10);
+}
+
+/* Backspace Button */
+button:nth-child(2) {
+  background: #ff9500;
+  color: rgb(5, 5, 5);
+}
+
+/* Percentage */
+button:nth-child(3) {
+  background: #ff9500;
+  color: rgb(9, 9, 9);
+}
+
+/* Operators */
+button:nth-child(4),
+button:nth-child(8),
+button:nth-child(12),
+button:nth-child(16) {
+  background: #007aff;
+  color: rgb(9, 9, 9);
+}
+
+/* Equal Button */
+.equal {
+  grid-column: span 2;
+  background: #34c759;
+  color: rgb(9, 9, 9);
+}
+
+.equal:hover {
+  background: #28a745;
 }
